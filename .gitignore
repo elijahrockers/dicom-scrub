@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+/dicom_scrub.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+
+# Generated test fixtures (synthetic DICOMs, regenerate with fixtures/create_test_fixtures.py)
+fixtures/data/
+
+# IDE
+.vscode/
+.idea/
